@@ -16,15 +16,15 @@
         .dashboard-container {
             display: flex;
             height: 100vh;
-            background: #0f0f0f;
+            background: var(--bg-color);
             overflow: hidden;
-            font-family: 'Inter', sans-serif;
+            font-family: var(--body-font);
         }
 
         /* Sidebar */
         .sidebar {
             width: 250px;
-            background: #161616;
+            background: var(--card-bg);
             padding: 2rem;
             border-right: 1px solid rgba(255, 255, 255, 0.05);
             display: flex;
@@ -32,11 +32,11 @@
         }
 
         .brand {
-            font-family: 'Syne', sans-serif;
+            font-family: var(--header-font);
             font-size: 1.5rem;
             font-weight: 700;
             margin-bottom: 3rem;
-            color: #fff;
+            color: var(--text-primary);
         }
 
         .nav-item {
@@ -44,7 +44,7 @@
             align-items: center;
             gap: 1rem;
             padding: 1rem;
-            color: #888;
+            color: var(--text-secondary);
             cursor: pointer;
             border-radius: 8px;
             transition: 0.3s;
@@ -53,7 +53,7 @@
         .nav-item:hover,
         .nav-item.active {
             background: rgba(255, 255, 255, 0.05);
-            color: #fff;
+            color: var(--text-primary);
         }
 
         /* Main Content */
@@ -92,7 +92,7 @@
         }
 
         .stat-card {
-            background: #1a1a1a;
+            background: var(--card-bg);
             padding: 2rem;
             border-radius: 12px;
             border: 1px solid rgba(255, 255, 255, 0.05);
@@ -100,13 +100,13 @@
 
         .stat-card h3 {
             font-size: 0.9rem;
-            color: #888;
+            color: var(--text-secondary);
             margin-bottom: 0.5rem;
         }
 
         .stat-card .value {
             font-size: 2rem;
-            font-family: 'Syne', sans-serif;
+            font-family: var(--header-font);
             font-weight: 700;
         }
 
@@ -125,7 +125,7 @@
 
         /* Chart Area */
         .chart-section {
-            background: #1a1a1a;
+            background: var(--card-bg);
             padding: 2rem;
             border-radius: 12px;
             border: 1px solid rgba(255, 255, 255, 0.05);
@@ -159,17 +159,13 @@
             align-items: center;
             gap: 0.5rem;
         }
-
-        /* Scanline Overlay for consistency */
-        .scanlines {
-            /* Reuse from main site style if active, else minimal */
-        }
     </style>
 </head>
 
 <body>
     <div class="cursor"></div>
     <div class="cursor-follower"></div>
+    <div class="film-grain"></div>
 
     <div class="dashboard-container">
         <!-- Sidebar -->
